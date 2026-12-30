@@ -29,15 +29,15 @@ StarRunner is an unofficial fan-made tool. It is not made, endorsed or supported
 
 ## Download
 
-**Latest version: v5.4.1** (Dec 30, 2026)
+**Latest version: v5.4.2** (Dec 30, 2026)
 
-- [StarRunner_v5.4.1_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.4.1/StarRunner_v5.4.1_no-install.zip) - 15 MB
-- [StarRunner_v5.4.1_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.4.1/StarRunner_v5.4.1_Setup.exe) - 15 MB
-- [StarRunner_v5.4.1_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.4.1/StarRunner_v5.4.1_source.zip) - 628 KB
+- [StarRunner_v5.4.2_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.4.2/StarRunner_v5.4.2_no-install.zip) - 15 MB
+- [StarRunner_v5.4.2_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.4.2/StarRunner_v5.4.2_Setup.exe) - 15 MB
+- [StarRunner_v5.4.2_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.4.2/StarRunner_v5.4.2_source.zip) - 632 KB
 
-What's new in v5.4.1:
+What's new in v5.4.2:
 
-- Added a new theme called Tater
+- New dashboard widget: Quantum route. Where you're jumping to, the time left and the distance left
 
 Older versions are on the [Releases page](https://github.com/codenomics/StarRunner/releases).
 
