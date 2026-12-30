@@ -19,6 +19,8 @@ StarRunner is an unofficial fan-made tool. It is not made, endorsed or supported
 - HCN Radio: plays HCN Radio's fan-made Star Citizen stations, with ship radio sound effects and a small on-top player.
 - Live game data (Star Citizen 5.0 and later): with the game's own Game Telemetry turned on, StarRunner sees your wallet balance, where you are, your last ship and when you die, as it happens. The Wallet tab lists every change to your balance. Hauling uses it too: it switches to the ship you sit in, reminds you to read a contract you track, and tells you when you reach your next stop (pop-up over the game, mini window highlight, sound - each can be turned off in Settings &gt; Hauling alerts...). It can also warn you about low fuel, low oxygen, being targeted and missile locks.
 - Home: RSI server status, your play time, and looks from the ship makers' cockpit screens (Aegis, Drake, Origin, RSI and more).
+- Dashboard: a window of its own for a second screen, with pages of live widgets: ship, shields, warning lights, health and injuries, hauling route, refinery timers, wallet and more. Make your own pages, and share them with other players as a small file.
+- Waypoints: type /showlocation in the game's chat to save a spot on a planet or moon. After that, each /showlocation shows how far it is and which way to turn. (Planets and moons of Stanton and Pyro, and Nyx I.)
 - Turn off the tabs you don't use, and it keeps itself up to date.
 
 > This application is built by AI. I made this for myself and I'm uploading it to GitHub for backup and to share in case anyone can get any use out of it. It's pretty specific to my setup and my needs, but if you can get any use out of it, then enjoy.
@@ -27,48 +29,15 @@ StarRunner is an unofficial fan-made tool. It is not made, endorsed or supported
 
 ## Download
 
-**Latest version: v5.0** (Dec 29, 2026)
+**Latest version: v5.1** (Dec 30, 2026)
 
-- [StarRunner_v5.0_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.0/StarRunner_v5.0_no-install.zip) - 15 MB
-- [StarRunner_v5.0_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.0/StarRunner_v5.0_Setup.exe) - 15 MB
-- [StarRunner_v5.0_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.0/StarRunner_v5.0_source.zip) - 610 KB
+- [StarRunner_v5.1_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.1/StarRunner_v5.1_no-install.zip) - 15 MB
+- [StarRunner_v5.1_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.1/StarRunner_v5.1_Setup.exe) - 15 MB
+- [StarRunner_v5.1_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.1/StarRunner_v5.1_source.zip) - 613 KB
 
-What's new in v5.0:
+What's new in v5.1:
 
-- Live game data now uses Star Citizen 5.0's official Game Telemetry: click Set up live game data on the Home tab, turn it on in the game (or let StarRunner do it) and paste the game's passphrase
-- Home shows where you are, your current or last ship, and deaths this session with a likely cause (ship crash, combat, no oxygen, instant...)
-- The old 4.10 live data switch is gone
-- Added a note that StarRunner is an unofficial fan tool, and the Star Citizen Developer Terms file
-- The refinery reader no longer keeps a growing debug file
-- Hauling: reads 5.0 contracts with the Read screen key (new objective wording, short names like "NB Int. Spaceport")
-- Hauling: sit in a pilot seat and the route and cargo map switch to that ship
-- Hauling: "Where I am in game" as the start follows you as you move
-- Hauling: tracking a contract that isn't on your list reminds you to read it, and the same contract is never added twice
-- Hauling: arriving at your next stop shows a pop-up over the game, a highlight in the mini window and a sound (each can be turned off in Settings > Hauling alerts...)
-- Hauling: Auto check-off now finishes whole contracts (complete, abandoned or failed come off the list, with their stops); stops and trips are checked off with your key. "Ask me first" lets your check-off key confirm a finished contract
-- Wallet: contract pay shows the contract's name, and new purchases show "Checking the game's logs" while the logs catch up
-- Live game data: a wrong passphrase is only tried once, then a pop-up tells you to paste the right one
-- Mining: ore finder numbers updated for patch 5.0, and a key to show or hide the mining overlay
-- Alerts over the game: low fuel, low quantum fuel, oxygen dropping, being targeted and missile lock, with sound (each can be turned off in Settings > Alerts and pop-ups...)
-- All pop-ups share one look (the mining overlay's, or your own) and show on the right side of the screen by default, or drag them to any spot you like; they wait until a quantum jump ends
-- Hauling: the mini window opens when you sit in a pilot seat with a route planned
-- Wallet: each change notes where you were and your ship, refuel, repairs, restock and insurance claims are named, short contract pay shows "Paid X of Y (short)", and Place names... merges places written two ways
-- My ships: give your ship a name and model ("Fat Bee" is an RSI Hermes); StarRunner uses your name when you sit in one, and it gets that model's cargo grid
-- Hauling: the RSI Aurora Mk II is on the ship list, and a ship that isn't on the list says so
-- Settings button at the top right: Check for updates, Themes, game alerts, Two PCs, and which tabs show
-- Each mini window (hauling, waypoints, radio) has its own transparency slider, on its own tab
-- Home is tidier: just the info cards (live game data, Game data, RSI status, play time), and the What's new window scrolls
-- Waypoints tab: type /showlocation in game chat to save a spot (with the place and your ship), then Find it to see how far away it is and which way to turn, in a pop-up over the game or a Mini window with a big arrow you can make any size (in a ship or on a bike the arrow turns with you and the distance counts down). In Stanton it also says the closest place to quantum travel to, with the heading and distance from there. Works on and in orbit around the planets and moons of Stanton and Pyro, and Nyx I (not at stations or in open space)
-- Dashboard (button at the top of the window): a separate window for a second screen, with pages of live widgets you move and resize on a grid: status strip, your body with injuries, lungs and helmet, vitals, loadout with warnings, ship and fuel, flight, shields and hull, warning lights, where you are, waypoint arrow, tracked contract, hauling route, refinery timers, wallet, this session, performance, HCN Radio and a clock. It shows a picture of your ship, like a hologram in your theme's color (nearly every ship in the game), and you can add your own (Widgets menu)
-- StarRunner notices a new Star Citizen patch and gets the newest recipes, Wikelo offers, hauling distances, prices and ship parts by itself (button and switch in Settings)
-- Mining: Can I break it? Pick your ship, laser, modules and gadget, scan a rock and press your Read screen key (or type its numbers): it says if you can break it, how much power it takes and what would help
-- Dashboard: Signature scanner and Can I break it? widgets, and a Mining page (Widgets > Add the Mining page)
-- Two PCs: play on one PC and keep StarRunner and its dashboard on another (Settings > Two PCs). The gaming PC runs a small helper that reads the screen, sends your keys and /showlocation, runs the mining overlay and shows pop-ups and the hauling and waypoint mini windows over the game. Everything is set up from the dashboard PC, also the mining scan area and overlay; Language Packs stay on the gaming PC. The PCs pair with a code and talk encrypted, only inside your home network
-- The What's new window is grouped by tab, with headings
-- Language Packs: a new layout that matches the rest of StarRunner
-- Language Packs: pick the game version (LIVE, PTU, HOTFIX...) from a dropdown. Opening, saving and backups all use it, and the save button names it
-- Dashboard: the Ship widget shows landing gear, doors and SCM/NAV, and there is a small widget with just those
-- Dashboard: Warning lights now looks and lights up like the strips beside your ship's screens, and a new Ship systems widget shows what's running (engines, life support, sensors, lights, doors and more)
+- Dashboard: export your pages as a small file and share them with other players. They drag it onto their dashboard and choose to add the pages or replace their own
 
 Older versions are on the [Releases page](https://github.com/codenomics/StarRunner/releases).
 
@@ -149,6 +118,12 @@ USING IT
 - Click a tab at the top to switch tools. StarRunner remembers the tab you
   had open. Drag a tab sideways to put the tabs in your own order. The window
   can be resized and maximized.
+- Dashboard (button at the top): most of it needs live game data. Edit layout
+  moves and resizes the widgets, Widgets adds or removes them, and + adds a
+  page. To share yours, click Widgets > Export pages... and send the file.
+  To use someone else's, drag the file onto your dashboard (or + > Import
+  pages...) and choose whether to add the pages or replace yours. The file
+  only holds the page names and where the widgets are, nothing about you.
 - Home tab: a quick look at each tool and the look in use, the RSI server
   status (checked every 10 minutes; "Status page" opens the full page) and
   your play time: the total since your earliest game log entry, this week and today.
