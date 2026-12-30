@@ -29,16 +29,20 @@ StarRunner is an unofficial fan-made tool. It is not made, endorsed or supported
 
 ## Download
 
-**Latest version: v5.2** (Dec 30, 2026)
+**Latest version: v5.3** (Dec 30, 2026)
 
-- [StarRunner_v5.2_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.2/StarRunner_v5.2_no-install.zip) - 15 MB
-- [StarRunner_v5.2_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.2/StarRunner_v5.2_Setup.exe) - 15 MB
-- [StarRunner_v5.2_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.2/StarRunner_v5.2_source.zip) - 615 KB
+- [StarRunner_v5.3_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.3/StarRunner_v5.3_no-install.zip) - 15 MB
+- [StarRunner_v5.3_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.3/StarRunner_v5.3_Setup.exe) - 15 MB
+- [StarRunner_v5.3_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.3/StarRunner_v5.3_source.zip) - 621 KB
 
-What's new in v5.2:
+What's new in v5.3:
 
-- Dashboard: the Widgets list scrolls now when it's longer than your screen
-- Scroll bars in the dashboard and Language Packs follow your theme
+- Mining: Pick area is explained better. It's only for signature scanning, and you only do it once
+- Mining: the Read screen key has its own spot and says what it does. One key reads refinery terminals, scanned rocks (Can I break it?) and hauling contracts
+- Hauling: the Read screen key and the check-off key sit together on the left, and each says what it does
+- Hauling: Best route gets wider when the cargo map doesn't need the room
+- Mining: Can I break it? waits until the rock's numbers hold still, and corrects its answer if the game changes them a moment later
+- Every scroll bar has the same look, in your theme's colors: lists, text boxes and long dropdowns too. The refinery timers have one now
 
 Older versions are on the [Releases page](https://github.com/codenomics/StarRunner/releases).
 
@@ -155,6 +159,9 @@ USING IT
   1. Click Pick area, switch to the game and scan a rock so the number shows.
      After 5 seconds the screen freezes - drag a box around the number.
      (Any game window mode works: Borderless, Windowed or Fullscreen.)
+     You only do this once, and it's only for signature scanning: refinery
+     timers and "Can I break it?" don't use it. Do it again only if the number
+     moves (new resolution, monitor or HUD).
   2. Click Start reading. The overlay shows e.g. "3x Titanium" while the
      number is on screen. It keeps working while you use the other tabs.
   The Signatures button opens the table of scan numbers (you can fix or add
@@ -162,7 +169,8 @@ USING IT
   overlay's colors, size, how long it stays and where it sits. Press F1 for
   more help.
 - Language Packs tab:
-  1. Click Choose language file (or drag a global.ini onto the window). "Get
+  1. Pick your game version and click Open game file, or click Choose another
+     file... (or drag a global.ini onto the window). "Get
      newest" downloads a community language pack from GitHub.
   2. Search the list, click an entry and type in the Current value box.
   3. Save my changes keeps just your edits in a small file (Documents\LangRunner).
@@ -220,7 +228,8 @@ USING IT
      again later. The disk button on a contract saves just that one, and
      Saved contracts... adds it back to the list.
      Check-off key: press F8 while you play to check off the stop you're at
-     (click "Check-off key: F8" to pick another key or turn it off).
+     (click the Key button beside CHECK-OFF KEY to pick another key or turn
+     it off).
   6. Cargo map (optional): check "Show the cargo map" and pick your ship. About
      100 ships already have their cargo holds filled in (with the biggest box each
      hold takes). If yours doesn't, or you want to add the ramp side, click
