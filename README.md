@@ -29,16 +29,15 @@ StarRunner is an unofficial fan-made tool. It is not made, endorsed or supported
 
 ## Download
 
-**Latest version: v5.4** (Dec 30, 2026)
+**Latest version: v5.4.1** (Dec 30, 2026)
 
-- [StarRunner_v5.4_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.4/StarRunner_v5.4_no-install.zip) - 15 MB
-- [StarRunner_v5.4_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.4/StarRunner_v5.4_Setup.exe) - 15 MB
-- [StarRunner_v5.4_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.4/StarRunner_v5.4_source.zip) - 625 KB
+- [StarRunner_v5.4.1_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.4.1/StarRunner_v5.4.1_no-install.zip) - 15 MB
+- [StarRunner_v5.4.1_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.4.1/StarRunner_v5.4.1_Setup.exe) - 15 MB
+- [StarRunner_v5.4.1_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.4.1/StarRunner_v5.4.1_source.zip) - 628 KB
 
-What's new in v5.4:
+What's new in v5.4.1:
 
-- Dashboard: tabs can have a window of their own, for a dashboard on every monitor. Drag a tab out and drop it on another screen, or right-click it > Open in its own window
-- Drop more tabs on that window, or drag them back. Closing it puts its tabs back in the main window, and everything opens again where you left it
+- Added a new theme called Tater
 
 Older versions are on the [Releases page](https://github.com/codenomics/StarRunner/releases).
 
@@ -144,8 +143,8 @@ USING IT
   back later. The game must be closed to copy or restore. Before anything is
   replaced, what was there is saved in a "before changes" folder next to your
   backups. Only your own user files are touched, never the game itself.
-- Themes (Themes... on the Home tab): previews of every
-  look - Runner, plus looks from the ship makers' cockpit screens (Aegis,
+- Themes (Settings > Themes...): previews of every
+  look - Runner, HCN Radio, Tater, plus looks from the ship makers' cockpit screens (Aegis,
   Aopoa, Argo, Banu Souli, Crusader, Drake, Esperia, Gatac, Grey's Market,
   Kruger, MISC, Origin, RSI). Pick one and click Restart now to use it.
 - Citizens tab: type a player's handle (the name in the address of their
