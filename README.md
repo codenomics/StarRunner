@@ -29,20 +29,16 @@ StarRunner is an unofficial fan-made tool. It is not made, endorsed or supported
 
 ## Download
 
-**Latest version: v5.3** (Dec 30, 2026)
+**Latest version: v5.4** (Dec 30, 2026)
 
-- [StarRunner_v5.3_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.3/StarRunner_v5.3_no-install.zip) - 15 MB
-- [StarRunner_v5.3_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.3/StarRunner_v5.3_Setup.exe) - 15 MB
-- [StarRunner_v5.3_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.3/StarRunner_v5.3_source.zip) - 621 KB
+- [StarRunner_v5.4_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.4/StarRunner_v5.4_no-install.zip) - 15 MB
+- [StarRunner_v5.4_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.4/StarRunner_v5.4_Setup.exe) - 15 MB
+- [StarRunner_v5.4_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.4/StarRunner_v5.4_source.zip) - 625 KB
 
-What's new in v5.3:
+What's new in v5.4:
 
-- Mining: Pick area is explained better. It's only for signature scanning, and you only do it once
-- Mining: the Read screen key has its own spot and says what it does. One key reads refinery terminals, scanned rocks (Can I break it?) and hauling contracts
-- Hauling: the Read screen key and the check-off key sit together on the left, and each says what it does
-- Hauling: Best route gets wider when the cargo map doesn't need the room
-- Mining: Can I break it? waits until the rock's numbers hold still, and corrects its answer if the game changes them a moment later
-- Every scroll bar has the same look, in your theme's colors: lists, text boxes and long dropdowns too. The refinery timers have one now
+- Dashboard: tabs can have a window of their own, for a dashboard on every monitor. Drag a tab out and drop it on another screen, or right-click it > Open in its own window
+- Drop more tabs on that window, or drag them back. Closing it puts its tabs back in the main window, and everything opens again where you left it
 
 Older versions are on the [Releases page](https://github.com/codenomics/StarRunner/releases).
 
@@ -129,6 +125,9 @@ USING IT
   To use someone else's, drag the file onto your dashboard (or + > Import
   pages...) and choose whether to add the pages or replace yours. The file
   only holds the page names and where the widgets are, nothing about you.
+  More than one monitor? Drag a tab out of the dashboard and drop it on another
+  screen (or right-click it > Open in its own window). Drop more tabs on that
+  window to add them. Closing it puts its tabs back in the main window.
 - Home tab: a quick look at each tool and the look in use, the RSI server
   status (checked every 10 minutes; "Status page" opens the full page) and
   your play time: the total since your earliest game log entry, this week and today.
