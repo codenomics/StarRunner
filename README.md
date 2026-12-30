@@ -29,15 +29,16 @@ StarRunner is an unofficial fan-made tool. It is not made, endorsed or supported
 
 ## Download
 
-**Latest version: v5.1** (Dec 30, 2026)
+**Latest version: v5.2** (Dec 30, 2026)
 
-- [StarRunner_v5.1_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.1/StarRunner_v5.1_no-install.zip) - 15 MB
-- [StarRunner_v5.1_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.1/StarRunner_v5.1_Setup.exe) - 15 MB
-- [StarRunner_v5.1_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.1/StarRunner_v5.1_source.zip) - 613 KB
+- [StarRunner_v5.2_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.2/StarRunner_v5.2_no-install.zip) - 15 MB
+- [StarRunner_v5.2_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.2/StarRunner_v5.2_Setup.exe) - 15 MB
+- [StarRunner_v5.2_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.2/StarRunner_v5.2_source.zip) - 615 KB
 
-What's new in v5.1:
+What's new in v5.2:
 
-- Dashboard: export your pages as a small file and share them with other players. They drag it onto their dashboard and choose to add the pages or replace their own
+- Dashboard: the Widgets list scrolls now when it's longer than your screen
+- Scroll bars in the dashboard and Language Packs follow your theme
 
 Older versions are on the [Releases page](https://github.com/codenomics/StarRunner/releases).
 
