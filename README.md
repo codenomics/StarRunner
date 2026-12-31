@@ -20,9 +20,10 @@ StarRunner is an unofficial fan-made tool. It is not made, endorsed or supported
 - Live game data (Star Citizen 5.0 and later): with the game's own Game Telemetry turned on, StarRunner sees your wallet balance, where you are, your last ship and when you die, as it happens. The Wallet tab lists every change to your balance. Hauling uses it too: it switches to the ship you sit in, reminds you to read a contract you track, and tells you when you reach your next stop (pop-up over the game, mini window highlight, sound - each can be turned off in Settings &gt; Hauling alerts...). It can also warn you about low fuel, low oxygen, being targeted and missile locks.
 - Home: RSI server status, your play time, and looks from the ship makers' cockpit screens (Aegis, Drake, Origin, RSI and more).
 - Dashboard: a window of its own for a second screen, with pages of live widgets: ship, shields, warning lights, health and injuries, hauling route, refinery timers, wallet and more. Make your own pages, and share them with other players as a small file.
-- Waypoints: type /showlocation in the game's chat to save a spot on a planet or moon. After that, each /showlocation shows how far it is and which way to turn. (Planets and moons of Stanton and Pyro, and Nyx I.)
+- Waypoints: type /showlocation in the game's chat to save a spot on a planet or moon. After that, each /showlocation shows how far it is and which way to turn. (Planets and moons of Stanton and Pyro, and Nyx I.) The planet map shows them on a globe you can turn and zoom, with every known place, and searches all planets and moons at once.
 - Replay: a star map that plays back where you went in a session, with your jumps, stops and deaths.
-- Stream Deck keys and other programs on your PC can press its buttons.
+- Stream Deck keys: its own keys for Elgato decks and VSDinside decks (VSD Craft), installed from Settings. They press StarRunner's buttons and show your next stop, the last rock, refinery time and more. Other programs can press the buttons too.
+- Dials for your Stream Deck that match your StarRunner theme: your dashboard tabs, VolRunner (volume and sound output), SpotRunner (Spotify) and, on VSDinside decks, KnobRunner (the mouse).
 - Turn off the tabs you don't use, and it keeps itself up to date.
 
 > This application is built by AI. I made this for myself and I'm uploading it to GitHub for backup and to share in case anyone can get any use out of it. It's pretty specific to my setup and my needs, but if you can get any use out of it, then enjoy.
@@ -31,24 +32,30 @@ StarRunner is an unofficial fan-made tool. It is not made, endorsed or supported
 
 ## Download
 
-**Latest version: v5.5** (Dec 31, 2026)
+**Latest version: v5.6** (Dec 31, 2026)
 
-- [StarRunner_v5.5_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.5/StarRunner_v5.5_no-install.zip) - 15 MB
-- [StarRunner_v5.5_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.5/StarRunner_v5.5_Setup.exe) - 15 MB
-- [StarRunner_v5.5_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.5/StarRunner_v5.5_source.zip) - 685 KB
+- [StarRunner_v5.6_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.6/StarRunner_v5.6_no-install.zip) - 16 MB
+- [StarRunner_v5.6_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.6/StarRunner_v5.6_Setup.exe) - 16 MB
+- [StarRunner_v5.6_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.6/StarRunner_v5.6_source.zip) - 739 KB
 
-What's new in v5.5:
+What's new in v5.6:
 
-- New tab: Replay. Watch where you went in a play session on a moving star map, with quantum jumps, stops, deaths and lost ships, and a timeline you can drag. New sessions are recorded by themselves with live game data on; older ones are made from the game's own logs and are less exact. Restarting the game within 20 minutes keeps it one session
-- Stream Deck keys, scripts and other apps on your PC can press StarRunner's buttons without a key (read the screen, check off a stop, mining overlay, dashboard tabs). The commands are in the readme, the switch is in Settings
-- Fixed a list that could stop reacting to clicks after a while
-- Refinery timers: the station comes from the live game data, so it no longer depends on reading the name off the screen
-- Refinery timers: reading the same job again updates its timer instead of adding a second one
-- Replay: when you land somewhere, the map goes up close and shows the place on its planet or moon
-- Replay: the contracts you had are listed on the map, and marked when they're done, failed or dropped (Contracts on the map turns it off)
-- Waypoints: Go to a place... leads you to any known outpost, cave, wreck or settlement, closest first. The closest quantum stop now works in Pyro and on Nyx I too. Places from StarMap (starmap.space)
-- Replay: Make video... saves a session as an mp4 file, wide (YouTube) or tall (phone)
-- Inventory: the stations and outposts in Pyro go by their own names (Ruin Station, Gaslight, Rat's Nest...) instead of the game's codes
+- Stream Deck keys come with StarRunner now, for Elgato decks and for VSDinside decks (VSD Craft). Settings > Stream Deck > Install puts them in, and updates or removes them later
+- Keys that press: read screen, read rock, check off, undo, mining overlay, a dashboard tab of your choice, next and previous tab
+- Keys that show: your next hauling stop, the last rock, refinery time left, where you're jumping to with the time left, and where you are
+- The keys wear the colors of your StarRunner theme. When StarRunner isn't open, pressing one opens it
+- For decks with knobs or dials (like the N4 Pro and the Stream Deck+): one that goes through your dashboard tabs, with the tab, your next stop, the last rock and more on its screen
+- HCN Radio on the deck: keys for play / stop, stations, volume and the song that's on, and a knob or dial that does it all
+- Two PCs: the Stream Deck can be plugged into either one
+- VolRunner (volume and output switch), SpotRunner (Spotify) and, for VSD Craft, KnobRunner (mouse knob) can go in from the same place, and they match your StarRunner theme
+- The mining overlay key and command start the reading by themselves when it wasn't on yet
+- HCN Radio: when a station is off the air it says so, and the FM, AM and SW sounds come back by themselves afterwards
+- Planet map (Waypoints tab): turn and zoom any planet or moon, with your waypoints, where you are, the quantum stops and every known outpost, cave and wreck. Click a dot and Go there leads you to it
+- Planet map, All planets and moons: search for a name or a kind of place (like derelict outpost) and see every one, grouped by planet
+- Better ship list (Hauling and Trade): new ships are added by themselves from the Star Citizen Wiki
+- Check boxes for the cargo modules of the Aurora Mk II, Retaliator and Galaxy, right under the ship box on Hauling and Trade and in My ships
+- The keys for read screen, check-off and the mining overlay say that there's a Stream Deck key for them too. Turning a key off only turns off the one on your keyboard
+- Fixed: the Pop out button over the cargo map could sit half outside it
 
 Older versions are on the [Releases page](https://github.com/codenomics/StarRunner/releases).
 
@@ -233,12 +240,17 @@ USING IT
      Under the contracts you see the total pay (from the rewards you typed)
      and how much you have earned so far.
   4. Ship list: type part of a name to find it. My ships... adds your own.
+     For an Aurora Mk II, Retaliator or Galaxy, check the cargo modules it has
+     under the ship box (also on the Trade tab): the game doesn't tell
+     StarRunner.
   5. Saved routes... keeps a whole route (ship, start and contracts) to load
      again later. The disk button on a contract saves just that one, and
      Saved contracts... adds it back to the list.
      Check-off key: press F8 while you play to check off the stop you're at
      (click the Key button beside CHECK-OFF KEY to pick another key or turn
-     it off).
+     it off). Off only means the key on your keyboard: the Stream Deck key and
+     the command for other programs keep working. The same goes for the read
+     screen key and the mining overlay key.
   6. Cargo map (optional): check "Show the cargo map" and pick your ship. About
      100 ships already have their cargo holds filled in (with the biggest box each
      hold takes). If yours doesn't, or you want to add the ramp side, click
@@ -327,7 +339,28 @@ USING IT
   Sessions are recorded while StarRunner is open and live game data is on.
   Older sessions come from the game's own logs, which don't name every place,
   so those can have gaps. The map isn't to scale.
-- Commands for Stream Deck keys, scripts and your own apps:
+- Stream Deck keys: Settings > Stream Deck > Install, next to VSD Craft or
+  Elgato. Check what you want: StarRunner's own keys, VolRunner, SpotRunner
+  and (VSD Craft only) KnobRunner. Unchecking one takes it out again. The
+  deck's program closes and opens again. Then look for StarRunner in its list
+  of actions and drag keys onto your deck. Click a key there for its choices,
+  like which dashboard tab it opens. A key says OPEN APP when StarRunner is
+  closed; pressing it opens StarRunner. After a StarRunner update, Settings
+  says when there are newer keys.
+  VSD Craft can take up to 2 minutes to open again: leave it alone, even if it
+  looks stuck. Elgato needs the Stream Deck app 6.4 or newer.
+- Knobs and dials (like the N4 Pro or the Stream Deck+): drag StarRunner's
+  Dashboard knob (Dashboard dial on Elgato) onto one. Turn it to go through
+  your dashboard tabs. Click it in VSD Craft or the Stream Deck app to choose
+  what its screen shows and what a push or a tap does.
+- HCN Radio on the deck: keys for play / stop, next and previous station,
+  louder and softer, and one that shows the song. On the Radio knob (Radio
+  dial on Elgato), turning is the volume and a push is play / stop; click it to
+  change that, or to show the song. It's the radio's own volume, not Windows'. The HCN Radio tab has
+  to be turned on in Settings.
+- Stream Deck and two PCs: plug the deck into either PC and install the keys
+  on that one. StarRunner has to run on both.
+- Commands for scripts and your own apps:
     StarRunner.exe --cmd "tab Mining"
   hands a command to the StarRunner that is already open. The commands:
     read            same as the Read screen key
@@ -341,11 +374,14 @@ USING IT
     tabs            the names of the dashboard tabs
     open hauling    open one of StarRunner's own tabs
     show            bring StarRunner to the front
+    radio           start or stop HCN Radio (or: radio play, radio stop,
+                    radio next, radio back, radio mute, radio volume 40,
+                    radio volume +5)
     state           what's going on, as name=value pairs: place, ship, the
-                    last rock, the next hauling stop, refinery, jump
+                    last rock, the next hauling stop, refinery, jump, radio
   Apps can also use the named pipe StarRunner.Commands.<your Windows name>:
-  send one line, get one line back. To turn all this off: Settings > Other
-  programs.
+  send one line, get one line back. To turn all this off (the keys too):
+  Settings > Stream Deck.
 
 GOOD TO KNOW
 ------------
@@ -423,6 +459,10 @@ GOOD TO KNOW
   it in %APPDATA%\StarRunner\places.txt. Nothing about you is sent.
 - Waypoints > Go to a place...: pick one, and each /showlocation shows the way.
   After a game patch the places can be a few kilometers off.
+- Waypoints > Planet map: drag to turn, scroll to zoom, double-click to go
+  closer. Click a dot to pick it, then Go there (or Find it, for a waypoint).
+  "All planets and moons" shows how many places each has. Search there for a
+  name or a kind of place, like derelict outpost, and click one in the list.
 - Commands only work from your own Windows account on the same PC. Nothing is
   opened on the network.
 - If something goes wrong, StarRunner-log.txt next to StarRunner.exe says what.
