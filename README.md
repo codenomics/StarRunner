@@ -21,6 +21,8 @@ StarRunner is an unofficial fan-made tool. It is not made, endorsed or supported
 - Home: RSI server status, your play time, and looks from the ship makers' cockpit screens (Aegis, Drake, Origin, RSI and more).
 - Dashboard: a window of its own for a second screen, with pages of live widgets: ship, shields, warning lights, health and injuries, hauling route, refinery timers, wallet and more. Make your own pages, and share them with other players as a small file.
 - Waypoints: type /showlocation in the game's chat to save a spot on a planet or moon. After that, each /showlocation shows how far it is and which way to turn. (Planets and moons of Stanton and Pyro, and Nyx I.)
+- Replay: a star map that plays back where you went in a session, with your jumps, stops and deaths.
+- Stream Deck keys and other programs on your PC can press its buttons.
 - Turn off the tabs you don't use, and it keeps itself up to date.
 
 > This application is built by AI. I made this for myself and I'm uploading it to GitHub for backup and to share in case anyone can get any use out of it. It's pretty specific to my setup and my needs, but if you can get any use out of it, then enjoy.
@@ -29,15 +31,24 @@ StarRunner is an unofficial fan-made tool. It is not made, endorsed or supported
 
 ## Download
 
-**Latest version: v5.4.2** (Dec 30, 2026)
+**Latest version: v5.5** (Dec 31, 2026)
 
-- [StarRunner_v5.4.2_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.4.2/StarRunner_v5.4.2_no-install.zip) - 15 MB
-- [StarRunner_v5.4.2_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.4.2/StarRunner_v5.4.2_Setup.exe) - 15 MB
-- [StarRunner_v5.4.2_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.4.2/StarRunner_v5.4.2_source.zip) - 632 KB
+- [StarRunner_v5.5_no-install.zip](https://github.com/codenomics/StarRunner/releases/download/v5.5/StarRunner_v5.5_no-install.zip) - 15 MB
+- [StarRunner_v5.5_Setup.exe](https://github.com/codenomics/StarRunner/releases/download/v5.5/StarRunner_v5.5_Setup.exe) - 15 MB
+- [StarRunner_v5.5_source.zip](https://github.com/codenomics/StarRunner/releases/download/v5.5/StarRunner_v5.5_source.zip) - 685 KB
 
-What's new in v5.4.2:
+What's new in v5.5:
 
-- New dashboard widget: Quantum route. Where you're jumping to, the time left and the distance left
+- New tab: Replay. Watch where you went in a play session on a moving star map, with quantum jumps, stops, deaths and lost ships, and a timeline you can drag. New sessions are recorded by themselves with live game data on; older ones are made from the game's own logs and are less exact. Restarting the game within 20 minutes keeps it one session
+- Stream Deck keys, scripts and other apps on your PC can press StarRunner's buttons without a key (read the screen, check off a stop, mining overlay, dashboard tabs). The commands are in the readme, the switch is in Settings
+- Fixed a list that could stop reacting to clicks after a while
+- Refinery timers: the station comes from the live game data, so it no longer depends on reading the name off the screen
+- Refinery timers: reading the same job again updates its timer instead of adding a second one
+- Replay: when you land somewhere, the map goes up close and shows the place on its planet or moon
+- Replay: the contracts you had are listed on the map, and marked when they're done, failed or dropped (Contracts on the map turns it off)
+- Waypoints: Go to a place... leads you to any known outpost, cave, wreck or settlement, closest first. The closest quantum stop now works in Pyro and on Nyx I too. Places from StarMap (starmap.space)
+- Replay: Make video... saves a session as an mp4 file, wide (YouTube) or tall (phone)
+- Inventory: the stations and outposts in Pyro go by their own names (Ruin Station, Gaslight, Rat's Nest...) instead of the game's codes
 
 Older versions are on the [Releases page](https://github.com/codenomics/StarRunner/releases).
 
@@ -305,6 +316,36 @@ USING IT
   dragging its bottom-right corner makes it bigger or smaller. How
   see-through each mini window is, is set on its own tab (Mini window transparency).
 - HCN Radio theme: in Themes, next to Runner, the look of hcnradio.com.
+- Replay tab: pick a session on the left and it plays. Long waits go by
+  quickly. Drag the timeline to jump around in it (the red marks are deaths),
+  roll the mouse wheel over the map to zoom and drag the map to move it.
+  Follow goes back to following you. Save picture... saves the map as it is.
+  Contracts on the map lists the contracts you had at that moment.
+  Make video... turns the whole replay into an mp4 file (1080p, no sound):
+  pick the speed, the camera and wide or tall, and leave the window open
+  while it works.
+  Sessions are recorded while StarRunner is open and live game data is on.
+  Older sessions come from the game's own logs, which don't name every place,
+  so those can have gaps. The map isn't to scale.
+- Commands for Stream Deck keys, scripts and your own apps:
+    StarRunner.exe --cmd "tab Mining"
+  hands a command to the StarRunner that is already open. The commands:
+    read            same as the Read screen key
+    rock            read the scanned rock
+    check / undo    check off the hauling stop / take it back
+    overlay         show or hide the mining overlay (or: overlay on,
+                    overlay off)
+    dashboard       open the dashboard
+    tab Mining      go to a dashboard tab, by name or number (tab 2),
+                    or tab next / tab back
+    tabs            the names of the dashboard tabs
+    open hauling    open one of StarRunner's own tabs
+    show            bring StarRunner to the front
+    state           what's going on, as name=value pairs: place, ship, the
+                    last rock, the next hauling stop, refinery, jump
+  Apps can also use the named pipe StarRunner.Commands.<your Windows name>:
+  send one line, get one line back. To turn all this off: Settings > Other
+  programs.
 
 GOOD TO KNOW
 ------------
@@ -370,6 +411,20 @@ GOOD TO KNOW
   in %APPDATA%\StarRunner\gaming-pc-logs. You can delete that folder.
   The firewall button adds two rules on the gaming PC (ports 2942 and 29427,
   private network and local addresses only).
+- Replay sessions are small text files in %APPDATA%\StarRunner\sessions. They
+  stay on your PC.
+- Where the replay gets its data: with StarRunner open and live game data set
+  up, it writes the session down while you play. Sessions without that are read
+  from the game's own logs (Game.log and logbackups) after the game is closed.
+  Those miss a few details, and the time a jump started is sometimes a guess.
+- Close the game and be back within 20 minutes, and it stays one session.
+- Places on planets and moons come from starmap.space. StarRunner downloads the
+  list once (about 400 KB) and again a few days after each game patch, and keeps
+  it in %APPDATA%\StarRunner\places.txt. Nothing about you is sent.
+- Waypoints > Go to a place...: pick one, and each /showlocation shows the way.
+  After a game patch the places can be a few kilometers off.
+- Commands only work from your own Windows account on the same PC. Nothing is
+  opened on the network.
 - If something goes wrong, StarRunner-log.txt next to StarRunner.exe says what.
 - To remove StarRunner: delete its folder and %APPDATA%\StarRunner.
 
@@ -385,10 +440,12 @@ Credits
   Cloud Imperium® are registered trademarks of Cloud Imperium Rights LLC. All rights reserved.
 - Ship cargo grid layouts (Hauling) come from sc-cargo.space (MIT license) and
   the Star Citizen Wiki (api.star-citizen.wiki). Thank you to both projects.
-- The Waypoints tab's planet positions and day lengths (Stanton and Pyro) and quantum stops (Stanton) come from
+- The Waypoints and Replay tabs' planet positions and day lengths (Stanton and Pyro) and quantum stops (Stanton) come from
   Star-Citizen-Navigation (github.com/Valalol/Star-Citizen-Navigation, Copyright (c) 2022 Valalol) and
   Citizen-Navigator (github.com/DayMan84/Citizen-Navigator, Copyright (c) 2026 DayMan84), both under the
   MIT License (text at the end of this file). Thank you to both.
+- Places on planets and moons (Waypoints, Replay and Inventory) come from StarMap (starmap.space),
+  made by Graupunkt and the community, through its free API. Thank you!
 - The Mining tab's "Can I break it?" uses the formula from mort13's Breakability Chart
   (github.com/mort13/BreakabilityChart, Copyright (c) 2026 mort13, MIT License, text at the end of this file).
   Laser, module and gadget numbers come from the Star Citizen Wiki. Thank you to both. It's an estimate, not official.
